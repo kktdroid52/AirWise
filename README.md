@@ -8,7 +8,7 @@ Winter smog makes air-quality numbers hard to act on. AirWise answers: **"What s
 - Dashboardd: AQI ring, category, PM2.5/PM10, source, time, and a DEMO badge when data is simulated
 - Daily planner with reasons, plus an optional family checklist
 - Ask AirWise: quick prompts; rule-based "assistant demo mode" unless an AI endpoint is configured
-- Indoor air checklist (room, size, ventilation, purifier)
+- Indoor air checklist (room, size, ventijlation, purifier)
 - Sustainable choice tracker with disclosed assumptions (exposure vs. emissions explained)
 - Short education section
 
